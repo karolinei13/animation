@@ -1,0 +1,51 @@
+#kvadrat{
+    background-color: blueviolet;
+    border-radius: 10px;
+    border-style: double;
+    width: 100px;
+    height: 100px;
+}
+
+#circle{
+    border-radius: 100px;
+    background-color: cadetblue;
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    top: 50px;
+    left: 0px;
+    transition: all 1s easy;
+}
+
+#box-circle{
+    border-color: crimson;
+    border-style: solid;
+    width: 600px;
+    height: 200px;
+    position: relative;
+}
+
+#buttons{
+    margin-top: 20px;
+}
+
+button{
+    margin-right: 10px;
+    padding: 10px;
+}
+
+#box-kvadrat2{
+    width: 600px;
+    height: 300px;
+    border-style: dashed;
+    border-color: chartreuse;
+    position: relative;
+}
+
+#kvadrat2{
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background-color: darksalmon;
+    transition: transform 1s easy;
+}
